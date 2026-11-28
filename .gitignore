@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+*.pt
+*.mp4
+*.avi
+*.csv
+.streamlit/

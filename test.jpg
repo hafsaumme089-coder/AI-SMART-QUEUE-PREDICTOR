@@ -1,0 +1,295 @@
+<!DOCTYPE html><!-- This site was created in Webflow. https://webflow.com --><!-- Last Published: Mon Nov 09 2026 14:16:42 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain="www.ikomia.ai" data-wf-page="645cec60ffb18d55e837da33" data-wf-site="645cec5fffb18d770e37da2c" lang="en" data-wf-collection="645cec60ffb18dacfa37da4f" data-wf-item-slug="yolo-world-object-detection"><head><meta charset="utf-8"/><link href="https://cdn.prod.website-files.com" rel="preconnect" crossorigin="anonymous"/><title>YOLO-World: Revolutionizing object detection with AI</title><meta content="Discover YOLO-World, the future of real-time object detection integrating vision and language models for unparalleled accuracy and speed." name="description"/><meta content="YOLO-World: Revolutionizing object detection with AI" property="og:title"/><meta content="Discover YOLO-World, the future of real-time object detection integrating vision and language models for unparalleled accuracy and speed." property="og:description"/><meta content="https://cdn.prod.website-files.com/645cec60ffb18d5ebb37da4b/65e87d7118d90b0f4562998e_output_1200.jpg" property="og:image"/><meta content="YOLO-World: Revolutionizing object detection with AI" name="twitter:title"/><meta content="Discover YOLO-World, the future of real-time object detection integrating vision and language models for unparalleled accuracy and speed." name="twitter:description"/><meta content="https://cdn.prod.website-files.com/645cec60ffb18d5ebb37da4b/65e87d7118d90b0f4562998e_output_1200.jpg" name="twitter:image"/><meta property="og:type" content="website"/><meta content="summary_large_image" name="twitter:card"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Webflow" name="generator"/><link href="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/css/ikomia.webflow.shared.0e5ab40bd.min.css" rel="stylesheet" type="text/css" integrity="sha384-Dlq0C9NnGRtroltBXuMRcVE3OQVgnp588Yz64GtOFDBVFCt6ElBwweze0GlTF97Z" crossorigin="anonymous"/><script type="text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script><link href="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/64633bf4f1c7ec90c728573a_Fav%20Icon%2032x32.png" rel="shortcut icon" type="image/x-icon"/><link href="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/645e095da2462692ce7ab2a2_Fav%20Icon%20256x256.jpg" rel="apple-touch-icon"/><link href="https://www.ikomia.ai/blog/yolo-world-object-detection" rel="canonical"/><link href="rss.xml" rel="alternate" title="RSS Feed" type="application/rss+xml"/><!-- Cal element-click embed code begins -->
+<script type="text/javascript">
+  (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+Cal("init", "ikomia-scale-discovery", {origin:"https://cal.com"});
+
+  Cal.ns["ikomia-scale-discovery"]("ui", {"styles":{"branding":{"brandColor":"#000000"}},"hideEventTypeDetails":false,"layout":"month_view"});
+  </script>
+  <!-- Cal element-click embed code ends -->
+
+<!-- CRISP element-click embed code begins -->
+<script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="c989e386-9e1b-4288-88c7-46959707836f";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>
+<!-- CRISP element-click embed code ends -->
+
+
+<!-- POSTHOG Session replay-->
+<script>
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug getPageViewId captureTraceFeedback captureTraceMetric".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('phc_EUebpSDjBLNtjoHOKf81wpcDWakxorvIKAdwmpi8yho', {
+        api_host: 'https://eu.i.posthog.com',
+        person_profiles: 'always', // or 'always' to create profiles for anonymous users as well
+    })
+</script>
+
+<!-- Cal tracking -->
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('[data-track="meeting-cta"]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      // PostHog
+      if (window.posthog) {
+        posthog.capture('meeting_cta_clicked', {
+          button_location: el.dataset.location || 'unknown',
+          button_text: (el.innerText || '').trim(),
+          page_url: window.location.href,
+          target_url: el.href || null
+        });
+      }
+
+      // Matomo / Piwik
+      if (window._paq) {
+        _paq.push([
+          'trackEvent',
+          'Meeting',
+          'CTA Click',
+          el.dataset.location || 'unknown'
+        ]);
+      }
+    });
+  });
+});
+</script><!--This is to style the code embed. You can find other themes to style your embed at https://highlightjs.org/-->
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/highlight.min.js"></script>
+
+<style>
+code {
+	padding: 15px 30px 30px 30px !Important;
+  margin: 0px !Important;
+  width: 100%;
+  border-radius: 4px;
+}
+.w-embed:after, .w-embed:before {
+ 	display: none !important;
+ }
+ 
+html {
+	background-color: #f3f3f3;
+}
+
+.youtube {
+	background-color: #000;
+	margin-bottom: 30px;
+	position: relative;
+	padding-top: 56.25%;
+	overflow: hidden;
+	cursor: pointer;
+}
+.youtube img {
+	width: 100%;
+	top: -16.82%;
+	left: 0;
+	opacity: 0.7;
+}
+.youtube .play-button {
+	width: 90px;
+	height: 60px;
+	background-color: #333;
+	box-shadow: 0 0 30px rgba( 0,0,0,0.6 );
+	z-index: 1;
+	opacity: 0.8;
+	border-radius: 6px;
+}
+.youtube .play-button:before {
+	content: "";
+	border-style: solid;
+	border-width: 15px 0 15px 26.0px;
+	border-color: transparent transparent transparent #fff;
+}
+.youtube img,
+.youtube .play-button {
+	cursor: pointer;
+}
+.youtube img,
+.youtube iframe,
+.youtube .play-button,
+.youtube .play-button:before {
+	position: absolute;
+}
+.youtube .play-button,
+.youtube .play-button:before {
+	top: 50%;
+	left: 50%;
+	transform: translate3d( -50%, -50%, 0 );
+}
+.youtube iframe {
+	height: 100%;
+	width: 100%;
+	top: 0;
+	left: 0;
+}
+</style>
+
+<!-- [Attributes by Finsweet] Table of Contents -->
+<script defer src="https://cdn.jsdelivr.net/npm/@finsweet/attributes-toc@1/toc.js"></script>
+
+<!-- [Attributes by Finsweet] CMS Slider -->
+<script async src="https://cdn.jsdelivr.net/npm/@finsweet/attributes-cmsslider@1/cmsslider.js"></script>
+
+<!-- [Attributes by Finsweet] Powerful Rich Text -->
+<script defer src="https://cdn.jsdelivr.net/npm/@finsweet/attributes-richtext@1/richtext.js"></script></head><body><div class="wrapper-site"><section class="section hero dark"><header class="navbar"><div class="navbar-desktop"><div class="container-medium z-index w-container"><div class="wrapper-col-navbar"><div class="wrap-logo-item-navbar"><a href="/" class="link-logo-navbar w-inline-block"><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/645e31c8a2d88aab4eb9f24f_logo.svg" loading="lazy" alt="Ikomia Logo" class="logo-navbar"/></a><div class="navbar-item"><div data-hover="true" data-delay="0" data-w-id="46b0be21-bf50-75e5-b0ce-37cc375f685b" class="dropdown-navbar w-dropdown"><div class="link-navbar w-dropdown-toggle"><div class="text-dropdown">Tools</div><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/645e3237ea7561daaace1b7e_Vector%2025.svg" loading="lazy" alt="Arrow" class="arrow-navbar"/></div><nav class="dropdown-list-navbar w-dropdown-list"><div class="wrap-dropdown-item-navbar"><a href="/scale" class="link-navbar small-menu flex-vertical w-inline-block"><div>SCALE</div><div class="text-sm grey-nav">SaaS Platform to deploy your AI solutions</div></a><a href="/computer-vision-algorithm-library" class="link-navbar small-menu flex-vertical w-inline-block"><div>HUB</div><div class="text-sm grey-nav">The best AI algorithms are in the HUB</div></a><a href="/api" class="link-navbar small-menu flex-vertical w-inline-block"><div>API</div><div class="text-sm grey-nav">Python API to build AI solutions</div></a><a href="/studio" class="link-navbar small-menu flex-vertical w-inline-block"><div>STUDIO</div><div class="text-sm grey-nav">Desktop app to craft projects</div></a></div></nav></div><div data-hover="true" data-delay="0" data-w-id="9df10d4c-aa6a-41cb-c681-0fab2c331d31" class="dropdown-navbar w-dropdown"><div class="link-navbar w-dropdown-toggle"><div class="text-dropdown">Resources</div><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/645e3237ea7561daaace1b7e_Vector%2025.svg" loading="lazy" alt="Arrow" class="arrow-navbar"/></div><nav class="dropdown-list-navbar w-dropdown-list"><div class="wrap-dropdown-item-navbar larger"><a href="https://docs.ikomia.ai/" target="_blank" class="link-navbar small-menu">SCALE Doc</a><a href="https://ikomia-dev.github.io/python-api-documentation/" target="_blank" class="link-navbar small-menu">Python API Doc</a><a href="https://ikomia.ai/blog/how-to-get-started-with-ikomia-studio" class="link-navbar small-menu">STUDIO Quickstart</a><a href="/blog" class="link-navbar small-menu">Blog</a><a href="https://github.com/Ikomia-dev" target="_blank" class="link-navbar small-menu">Github</a><a href="https://imaginarium.ikomia.ai" target="_blank" class="link-navbar link-new">Imaginarium<span><sup class="new-highlight">New</sup></span></a></div></nav></div><a href="/plans" class="link-navbar">Pricing</a></div></div><div class="wrap-btn-navbar"><a href="https://app.ikomia.ai/signin" class="link-navbar w-inline-block"><div class="text-block">Sign in</div></a><div class="wrap-cta-navbar"><a class="button cta-navbar w-inline-block" data-cal-config="{&#x27;layout&#x27;:&#x27;month_view&#x27;}" data-track="meeting-cta" href="#" target="_blank" data-w-id="16a2b109-71a6-4378-3810-d74409e5c88f" data-location="navbar" data-cal-namespace="ikomia-scale-discovery" data-cal-link="ludovic.barusseau/ikomia-scale-discovery"><div>Book a demo</div></a></div><a href="https://app.ikomia.ai/signup" class="button secondary w-button">Try  for free</a></div></div></div></div><div class="navbar-mobile"><a href="/" class="link-logo-navbar w-inline-block"><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/645e31c8a2d88aab4eb9f24f_logo.svg" loading="lazy" alt="Ikomia Logo" class="logo-navbar"/></a><a data-w-id="4d3fda9b-def7-a042-6b6b-4e2212c1a782" href="#" class="burger-navbar w-inline-block"><div data-is-ix2-target="1" class="burger-lottie" data-w-id="4d3fda9b-def7-a042-6b6b-4e2212c1a783" data-animation-type="lottie" data-src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/6462435077c52f88dac7bcae_Ikomia_Menu_Burger.lottie" data-loop="0" data-direction="1" data-autoplay="0" data-renderer="svg" data-default-duration="3.033333333333333" data-duration="0" data-loading="eager" data-ix2-initial-state="0"></div></a><div class="menu-burger"><div class="container w-container"><div class="wrap-item-burger-menu"><div class="navbar-item"><div data-hover="true" data-delay="0" data-w-id="46b0be21-bf50-75e5-b0ce-37cc375f685b" class="dropdown-navbar w-dropdown"><div class="link-navbar w-dropdown-toggle"><div class="text-dropdown">Tools</div><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/645e3237ea7561daaace1b7e_Vector%2025.svg" loading="lazy" alt="Arrow" class="arrow-navbar"/></div><nav class="dropdown-list-navbar w-dropdown-list"><div class="wrap-dropdown-item-navbar"><a href="/scale" class="link-navbar small-menu flex-vertical w-inline-block"><div>SCALE</div><div class="text-sm grey-nav">SaaS Platform to deploy your AI solutions</div></a><a href="/computer-vision-algorithm-library" class="link-navbar small-menu flex-vertical w-inline-block"><div>HUB</div><div class="text-sm grey-nav">The best AI algorithms are in the HUB</div></a><a href="/api" class="link-navbar small-menu flex-vertical w-inline-block"><div>API</div><div class="text-sm grey-nav">Python API to build AI solutions</div></a><a href="/studio" class="link-navbar small-menu flex-vertical w-inline-block"><div>STUDIO</div><div class="text-sm grey-nav">Desktop app to craft projects</div></a></div></nav></div><div data-hover="true" data-delay="0" data-w-id="9df10d4c-aa6a-41cb-c681-0fab2c331d31" class="dropdown-navbar w-dropdown"><div class="link-navbar w-dropdown-toggle"><div class="text-dropdown">Resources</div><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/645e3237ea7561daaace1b7e_Vector%2025.svg" loading="lazy" alt="Arrow" class="arrow-navbar"/></div><nav class="dropdown-list-navbar w-dropdown-list"><div class="wrap-dropdown-item-navbar larger"><a href="https://docs.ikomia.ai/" target="_blank" class="link-navbar small-menu">SCALE Doc</a><a href="https://ikomia-dev.github.io/python-api-documentation/" target="_blank" class="link-navbar small-menu">Python API Doc</a><a href="https://ikomia.ai/blog/how-to-get-started-with-ikomia-studio" class="link-navbar small-menu">STUDIO Quickstart</a><a href="/blog" class="link-navbar small-menu">Blog</a><a href="https://github.com/Ikomia-dev" target="_blank" class="link-navbar small-menu">Github</a><a href="https://imaginarium.ikomia.ai" target="_blank" class="link-navbar link-new">Imaginarium<span><sup class="new-highlight">New</sup></span></a></div></nav></div><a href="/plans" class="link-navbar">Pricing</a></div><a href="https://app.ikomia.ai/signin" class="link-navbar w-inline-block"><div class="text-block">Sign in</div><div class="icon-arrow-button"><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/645e2024c3daa18922db7350_Vector%20(1).svg" loading="lazy" alt="Arrow" class="icon-arrow-button"/></div></a><a href="https://app.ikomia.ai/signup" class="button secondary w-button">Try  for free</a><div class="wrap-cta-navbar"><a class="button cta-navbar w-inline-block" data-cal-config="{&#x27;layout&#x27;:&#x27;month_view&#x27;}" data-track="meeting-cta" href="#" target="_blank" data-w-id="16a2b109-71a6-4378-3810-d74409e5c88f" data-location="navbar" data-cal-namespace="ikomia-scale-discovery" data-cal-link="ludovic.barusseau/ikomia-scale-discovery"><div>Book a demo</div></a></div></div></div><div class="divider-mobile"></div></div></div></header><div class="container-medium center z-index w-container"><div class="wrapper-col center-vertical relative"><div class="col-10"><h1 class="dsp-2xl secondary">Introducing YOLO-World: a new era in object detection technology</h1><div class="wrap-author-text"><div class="text-md orange">Allan Kouidri</div><div class="text-md orange">-</div><div class="text-md orange">3/27/2024</div></div><img src="https://cdn.prod.website-files.com/645cec60ffb18d5ebb37da4b/65e87d7118d90b0f4562998e_output_1200.jpg" alt="Zero shot object detection with YOLO-World" sizes="(max-width: 767px) 92vw, (max-width: 1439px) 512px, 540px" srcset="https://cdn.prod.website-files.com/645cec60ffb18d5ebb37da4b/65e87d7118d90b0f4562998e_output_1200-p-500.jpg 500w, https://cdn.prod.website-files.com/645cec60ffb18d5ebb37da4b/65e87d7118d90b0f4562998e_output_1200-p-800.jpg 800w, https://cdn.prod.website-files.com/645cec60ffb18d5ebb37da4b/65e87d7118d90b0f4562998e_output_1200.jpg 1200w" class="main-image-blog"/></div></div></div></section></div><div class="section small-padding-bottom"><div class="container-medium w-container"><div class="wrapper-col align-top"><div class="col-3 sticky-menu"><div class="card no-radius"><div class="wrap-card-parent-content-menu-blog"><div class="wrap-card-content"><div class="dsp-md small-margin-bottom">Table of contents</div><div class="hidden-div"><div class="fs-toc_div-wrapper"><a fs-toc-element="link" href="#" class="fs-toc-link">H2 heading</a></div></div><div class="related-articles"><div class="dsp-md small-margin-bottom">Related reads</div><div class="wrap-related-aritcles"><a href="https://www.ikomia.ai/blog/grounding-dino-zero-shot-detection-explained" class="link-related">Grounding DINO Explained</a><a href="https://www.ikomia.ai/blog/train-yolov9-custom-object-detection-guide" class="link-related">How to Train YOLOv9 for Custom Object Detection</a><a href="https://www.ikomia.ai/blog/train-yolov8-custom-dataset" class="link-related">YOLOv8 Instance Segmentation</a><a href="#" class="link-related w-dyn-bind-empty"></a></div></div></div></div></div></div><div class="col-7"><div fs-toc-offsettop="6rem" fs-richtext-element="rich-text" fs-toc-element="contents" class="rich-text-blog w-richtext"><p>YOLO-World introduces an innovative framework for real-time object detection, expanding the capabilities of traditional YOLO models through vision-language integration. This approach allows for dynamic, open-vocabulary object recognition, significantly enhancing detection performance across diverse datasets.</p><p>‍</p><p>‍</p><h2><strong>What is YOLO-World?</strong></h2><p><strong>YOLO-World is a cutting-edge object detection framework that uses both vision and language models to recognize a broad range of objects, not just those it was specifically trained to find. By using descriptions in language, it can identify many different items more accurately and flexibly.</strong></p><p>‍</p><p>‍</p><h3><strong>New object detector paradigm </strong></h3><p>The YOLO-World framework facilitates the dynamic specification of classes via custom prompts, enabling users to customize the model according to their unique requirements <strong>without retraining</strong>. This feature is helpful for adjusting the model to new areas or specific tasks that weren&#x27;t initially included in the training data.</p><p>‍</p><figure style="max-width:1188pxpx" class="w-richtext-align-fullwidth w-richtext-figure-type-image"><div><img loading="lazy" alt="Comparison with Detection Paradigms" src="https://cdn.prod.website-files.com/645cec60ffb18d5ebb37da4b/66f11e454748cd900f86c05c_65e87e0a85a2fc0b5108918f_paradigm.jpeg"/></div><figcaption>Comparison with Detection Paradigms. [1]</figcaption></figure><p>‍</p><ol role="list"><li><strong>Traditional Object Detector</strong></li></ol><p>These detectors are designed to identify objects within a fixed, pre-defined vocabulary, which is determined by the categories available in the training datasets, such as the 80 categories of the COCO dataset. This fixed vocabulary restricts the detector&#x27;s application in scenarios that require recognition of objects outside this set vocabulary, limiting its adaptability and utility in open-world scenes.</p><p>‍</p><ol start="2" role="list"><li><strong>Previous Open-Vocabulary Detectors</strong></li></ol><p>Earlier approaches to open-vocabulary detection sought to address the limitations of fixed vocabulary detectors by creating large, heavy detectors capable of processing a broader range of objects. These detectors tend to have a strong capacity due to their size but come with the drawback of requiring simultaneous encoding of images and text for prediction. </p><p>‍</p><p>This process, while effective in broadening the range of detectable objects, is computationally intensive and impractical for real-time applications due to its time-consuming nature.</p><p>‍</p><ol start="3" role="list"><li><strong>YOLO-World</strong></li></ol><p>YOLO-World introduces a paradigm shift by demonstrating the effectiveness of lightweight detectors in performing open-vocabulary detection. Unlike previous approaches that rely on large models and online vocabulary encoding, YOLO-World employs a &quot;prompt-then-detect&quot; method that significantly improves inference efficiency. </p><p>‍</p><p>This approach involves generating prompts based on user needs, which are then encoded into an offline vocabulary. The model can re-parameterize this offline vocabulary as part of its weights, allowing for faster deployment and acceleration. </p><p>‍</p><p>This method represents a significant advancement in making open-vocabulary object detection more practical and applicable in real-world situations, where quick and accurate detection is paramount.</p><p>‍</p><p>‍</p><h3><strong>YOLO-World Architecture</strong></h3><p> At its core, YOLO-World integrates a YOLO detector, a Text Encoder, and a novel Re-parameterizable Vision-Language Path Aggregation Network (RepVL-PAN), focusing on enhancing text and image representation through cross-modality fusion. Here&#x27;s a breakdown of its components:</p><p>‍</p><figure style="max-width:1176pxpx" class="w-richtext-align-fullwidth w-richtext-figure-type-image"><div><img loading="lazy" alt="Overall Architecture of YOLO-World" src="https://cdn.prod.website-files.com/645cec60ffb18d5ebb37da4b/66f11e454748cd900f86c084_65e87e282dec999ccdd5233e_archi.jpeg"/></div><figcaption>Overall Architecture of YOLO-World. [3]</figcaption></figure><p>‍</p><p>‍</p><ul role="list"><li><strong>YOLO Detector</strong>: Developed based on YOLOv8, it comprises a Darknet backbone for image encoding, a path aggregation network (PAN) for generating multi-scale feature pyramids, and a head for bounding box regression and object embeddings.</li></ul><p>‍</p><ul role="list"><li><strong>Text Encoder</strong>: Utilizes a Transformer text encoder, pre-trained by CLIP, to transform input text into text embeddings. This encoder is specifically chosen for its superior visual-semantic capabilities, allowing for a more effective connection between visual objects and texts.</li></ul><p>‍</p><ul role="list"><li><strong>Re-parameterizable Vision-Language Path Aggregation Network</strong> (RepVL-PAN): This component is crucial for the interaction between image features and text embeddings, enhancing the visual-semantic representation for open-vocabulary capability. The architecture follows top-down and bottom-up paths to establish feature pyramids with multi-scale image features. It introduces the Text-guided CSPLayer (T-CSPLayer) and Image-Pooling Attention (I-Pooling Attention) for enriching the fusion between image and text features.</li></ul><p>‍</p><p>During inference, the offline vocabulary embeddings can be re-parameterized into weights of convolutional or linear layers for deployment, optimizing the process for real-time applications. This approach significantly enhances the flexibility and efficiency of the YOLO-World architecture, allowing it to perform open-vocabulary object detection with improved accuracy and speed.</p><p>‍</p><ul role="list"><li><strong>Real-Time Processing</strong>: YOLO-World capitalizes on the computational efficiency of Convolutional Neural Networks (CNNs) to deliver swift open-vocabulary detection. This makes it an ideal solution for industries requiring instantaneous object detection and analysis.</li></ul><p>‍</p><ul role="list"><li><strong>Efficiency and High Performance</strong>: YOLO-World significantly cuts down on computational needs and resources, offering a high-efficiency solution that outperforms traditional models like SAM, all while maintaining a much lower computational cost. This efficiency is achieved without compromising the model&#x27;s performance, allowing for real-time operations with high accuracy.</li></ul><p>‍</p><ul role="list"><li><strong>Benchmark Superiority</strong>: YOLO-World excels in speed and efficiency against other open-vocabulary detectors like the MDETR and GLIP series, as demonstrated across standard benchmarks. Its effectiveness, powered by a single NVIDIA V100 GPU, highlights the model&#x27;s advanced design and capabilities.</li></ul><figure style="max-width:800pxpx" class="w-richtext-align-fullwidth w-richtext-figure-type-image"><div><img loading="lazy" alt="YOLO-World Speed-and-Accuracy Curve" src="https://cdn.prod.website-files.com/645cec60ffb18d5ebb37da4b/66f11e454748cd900f86c081_65e87e54043d95d6b04529d1_speed_accu.jpeg"/></div><figcaption>Speed-and-Accuracy Curve. [1]</figcaption></figure><p>‍</p><ul role="list"><li><strong>Inference with Offline Vocabulary</strong>: Utilizing a &quot;prompt-then-detect&quot; approach, YOLO-World boosts operational efficiency by leveraging pre-computed offline vocabulary embeddings. This method enables the integration of custom prompts, such as captions or categories, directly into the model, simplifying the detection process by eliminating the need for real-time computation for each input.</li></ul><p>‍</p><ul role="list"><li><strong>Advanced Detection with YOLOv8</strong>: Leveraging the foundation of Ultralytics YOLOv8, YOLO-World incorporates the latest in real-time object detection technology. This ensures outstanding open-vocabulary detection performance, characterized by unmatched accuracy and speed.</li></ul><p>‍</p><ul role="list"><li><strong>Versatile Application</strong>: Designed innovatively, YOLO-World unlocks new potentials in a variety of vision tasks, showing significant speed improvements over existing approaches. Its versatility renders it suitable for a wide range of practical uses, enhancing its value beyond conventional object detection scenarios.</li></ul><p>‍</p><p>‍</p><p>‍</p><h2><strong>Easily run YOLO-World Object Detection </strong></h2><p>‍</p><h3><strong>Setup</strong></h3><p>With the Ikomia API, you can effortlessly detect object on your image with YOLO-World using just a few lines of code.</p><p>‍</p><p>To get started, you need to install the API in a virtual environment [2].</p><div class="w-embed"><pre>
+<code class="bash">
+pip install ikomia
+</code>
+</pre></div><p>‍</p><h3><strong>Run YOLO-World with a few lines of code</strong></h3><p>‍</p><p>You can also directly charge the notebook we have prepared.</p><div class="w-embed"><pre>
+<code class="bash">
+pip install ikomia
+</code>
+</pre></div><p>‍</p><h3><strong>Run YOLO-World with a few lines of code</strong></h3><p>‍</p><p>You can also directly charge the notebook we have prepared.</p><div class="w-embed"><div class="wrap-button margin-top-small center-vertical">
+	<div class="margin-top-small">
+		<a href="https://github.com/Ikomia-dev/notebooks/blob/main/examples/HOWTO_run_YOLO_World_with_Ikomia_API.ipynb" target="_blank" class="notebook-button-blog w-inline-block" style="color:#ffffff">
+			<div>Go to notebook</div>
+		</a>
+	</div>
+
+	<div class="margin-top-small">
+		<a href="https://colab.research.google.com/github/Ikomia-dev/notebooks/blob/main/examples/HOWTO_run_YOLO_World_with_Ikomia_API.ipynb" target="_blank" class="colab-button-blog w-inline-block" style="color:#ffffff">
+			<div>Go to Colab</div>
+		</a>
+	</div>
+</div></div><div class="w-embed"><pre>
+<code class="python">
+from ikomia.dataprocess.workflow import Workflow
+from ikomia.utils.displayIO import display
+
+
+# Init your workflow
+wf = Workflow()
+
+# Add algorithm
+algo = wf.add_task(name="infer_yolo_world", auto_connect=True)
+
+algo.set_parameters({
+        "model_name": "yolo_world_v2_x",
+        "prompt": "person, cup, laptop, glasses, plant",
+        "max_dets": "100",
+        "conf_thres": "0.1",
+        "iou_thres": "0.25"
+})
+
+wf.run_on(url="https://github.com/Ikomia-dev/notebooks/blob/main/examples/img/img_people_workspace.jpg?raw=true")
+
+# Display your image
+display(algo.get_image_with_graphics())
+</code>
+</pre></div><p><strong>List of parameters:</strong></p><ul role="list"><li><strong>model_name</strong> (str) - default &#x27;yolo_world_m&#x27;: Name of the YOLO_WORLD pre-trained model. Other model available:</li></ul><p>            - yolo_world_s</p><p>            - yolo_world_v2_s</p><p>            - yolo_world_m</p><p>            - yolo_world_v2_m</p><p>            - yolo_world_l</p><p>            - yolo_world_v2_l</p><p>            - yolo_world_l_plus            </p><p>            - yolo_world_v2_l_plus</p><p>            - yolo_world_l_x</p><p>            - yolo_world_v2_l_x</p><ul role="list"><li><strong>conf_thres</strong> (float) default &#x27;0.1&#x27;: Box threshold for the prediction [0,1].</li><li><strong>iou_thres</strong> (float) - default &#x27;0.25&#x27;: Intersection over Union, degree of overlap between two boxes [0,1].</li><li><strong>max_dets</strong> (int) - default &#x27;100&#x27;: The maximum number of bounding boxes that can be retained across all classes after NMS (Non-Maximum Suppression). This parameter limits the total number of detections returned by the model, ensuring that only the most confident detections are retained.</li><li><strong>cuda</strong> (bool): If True, CUDA-based inference (GPU). If False, run on CPU. If using a custom model:</li><li><strong>model_weight_file</strong> (str, <em>optional</em>): Path to model weights file .pth.<strong>‍</strong></li><li><strong>config_file</strong> (str, <em>optional</em>): Path to model config file .py.</li></ul><figure style="max-width:800pxpx" class="w-richtext-align-fullwidth w-richtext-figure-type-image"><div><img loading="lazy" alt="Zero shot object detection with YOLO-World" src="https://cdn.prod.website-files.com/645cec60ffb18d5ebb37da4b/66f11e454748cd900f86c05f_65e885df146ede25a28597a6_output.jpeg"/></div><figcaption>Original image source [3]</figcaption></figure><p>‍</p><p>‍</p><h2><strong>Build your own workflow with Ikomia</strong></h2><p>In this tutorial, we have seen the process of developing a workflow for zero-shot object detection using YOLO-World. The Ikomia API helps in streamlining the creation of computer vision workflows, allowing you to chain algorithms from different frameworks and offering the flexibility to experiment with various parameters for optimal results.</p><p>‍</p><p>‍</p><h3><strong>Resources:</strong></h3><ul role="list"><li>Explore the <a target="_blank" href="https://app.ikomia.ai/hub/">Ikomia HUB</a>, which presents a wide array of algorithms accompanied by accessible code snippets, facilitating easier experimentation and assessment.</li><li>Find detailed guidance on leveraging the API to its fullest potential within the <a target="_blank" href="https://ikomia-dev.github.io/python-api-documentation/getting_started.html">Ikomia documentation</a>.</li><li>Experience <a target="_blank" href="https://www.ikomia.ai/studio">Ikomia STUDIO</a>, a key part of the ecosystem that provides a more visual and intuitive method for image processing. It features a user desktop application that mirrors the capabilities of the API, enhancing the experimentation process.</li></ul><p>‍</p><p>‍</p><p>‍</p><h2><strong>References</strong></h2><p>‍[1] <a target="_blank" href="https://www.ikomia.ai/blog/a-step-by-step-guide-to-creating-virtual-environments-in-python">YOLO-World: Real-Time Open-Vocabulary Object Detection</a></p><p>[2] <a target="_blank" href="https://www.ikomia.ai/blog/a-step-by-step-guide-to-creating-virtual-environments-in-python">How to create a virtual environment in Python</a></p><p>[3] <a target="_blank" href="https://www.pexels.com/photo/women-standing-beside-corkboard-3184296/">https://www.pexels.com/photo/women-standing-beside-corkboard-3184296/</a></p></div><div data-delay="4000" data-animation="slide" class="slider-blog w-condition-invisible w-slider" data-autoplay="false" data-easing="ease" data-hide-arrows="false" data-disable-swipe="false" data-autoplay-limit="0" data-nav-spacing="3" data-duration="500" data-infinite="true" fs-cmsslider-element="slider"><div class="mask-blog w-slider-mask"><div class="slide-blog w-slide"><img src="https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg" loading="lazy" alt="" class="image-slide"/></div></div><div class="arrow-slider w-slider-arrow-left"><div class="wrap-arrow-slide"><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/64709f32a93d52282ec08c61_Group%2048096081.svg" loading="lazy" alt="Arrow" class="arrow-slide"/></div></div><div class="arrow-slider w-slider-arrow-right"><div class="wrap-arrow-slide"><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/64709f59deace073b869851a_Group%2048096080.svg" loading="lazy" alt="Arrow" class="arrow-slide"/></div></div><div class="slide-nav w-slider-nav w-round w-num"></div></div><div class="collection-hidden w-dyn-list"><div class="w-dyn-empty"><div>No items found.</div></div></div><div fs-toc-offsettop="6rem" fs-richtext-element="rich-text" fs-toc-element="contents" class="rich-text-blog w-dyn-bind-empty w-richtext"></div></div><div class="col-3 sticky-menu"><div class="card no-radius"><div class="wrap-card-parent-content-menu-blog"><div class="wrap-card-content"><div class="wrap-cta-blog"><a href="https://imaginarium.ikomia.ai/" class="card w-inline-block"><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/66fe8b44a9fe7344105d637b_join_imaginarium_1.avif" loading="lazy" sizes="(max-width: 479px) 83vw, (max-width: 767px) 363px, (max-width: 991px) 24vw, (max-width: 1279px) 201.484375px, (max-width: 1439px) 228.484375px, 239.265625px" srcset="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/66fe8b44a9fe7344105d637b_join_imaginarium_1-p-500.avif 500w, https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/66fe8b44a9fe7344105d637b_join_imaginarium_1.avif 1024w" alt="" class="card-image"/><div class="wrap-card-parent-content grey"><div class="wrap-card-content"><div class="label center">Go to imaginarium</div><div class="wrap-text-description"><div class="text-sm grey-nav">Create stunning visuals with Ikomia GenAI platform.</div></div></div></div></a></div></div><div class="wrap-card-content"><div class="wrap-cta-blog"><div class="dsp-md small-margin-bottom large-margin-top">Want to deploy custom AI ?</div><div class="wrap-text-description"><div class="text-sm large-margin-bottom">Deploy your own AI solutions at scale.</div></div><a href="https://app.ikomia.ai" class="button w-button">Try Ikomia SCALE</a></div></div></div></div></div></div></div></div><div class="wrapper-site sticky-menu"><section class="section no-padding-top"><div class="container-medium w-container"><div class="wrapper-col center-horizontal"><div class="col-5"><div data-w-id="d63f75fc-99ff-8b6a-26f4-32527befab67" class="card-cta"><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/654a7c059714b948a3128490_Rectangle%20213_right.jpg" loading="lazy" sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" srcset="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/654a7c059714b948a3128490_Rectangle%20213_right-p-500.jpg 500w, https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/654a7c059714b948a3128490_Rectangle%20213_right-p-800.jpg 800w, https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/654a7c059714b948a3128490_Rectangle%20213_right.jpg 1104w" alt="" class="image-zoom-background"/><div class="wrap-card-content z-index"><div class="label">#API</div><h3 class="dsp-md no-margin-bottom dsp-md-sec">Build with Python API</h3><div class="wrap-button"><a data-w-id="d63f75fc-99ff-8b6a-26f4-32527befab6f" href="/api" class="button-inline secondary w-inline-block"><div class="text-inline-cta secondary">Get started</div><div class="icon-arrow-button"><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/645e2024c3daa18922db7350_Vector%20(1).svg" loading="lazy" alt="Arrow" class="arrow-button"/></div></a></div></div></div></div><div class="col-5"><div data-w-id="6ff76705-6551-cd21-24ef-96f79d033e99" class="card-cta"><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/65eb5cdde28c610427350b3c_Group%2048096286.jpg" loading="lazy" sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" srcset="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/65eb5cdde28c610427350b3c_Group%2048096286-p-500.jpg 500w, https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/65eb5cdde28c610427350b3c_Group%2048096286-p-800.jpg 800w, https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/65eb5cdde28c610427350b3c_Group%2048096286.jpg 1104w" alt="" class="image-zoom-background"/><div class="wrap-card-content z-index"><div class="label">#STUDIO</div><h3 class="dsp-md no-margin-bottom dsp-md-sec">Create with STUDIO app</h3><div class="wrap-button"><a data-w-id="b785f0dc-587c-fc33-b34a-f0b4b8c33716" href="/studio" class="button-inline secondary w-inline-block"><div class="text-inline-cta secondary">Get started</div><div class="icon-arrow-button"><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/645e2024c3daa18922db7350_Vector%20(1).svg" loading="lazy" alt="Arrow" class="arrow-button"/></div></a></div></div></div></div></div></div></section><section class="section no-padding-top"><div class="container-medium w-container"><div class="collection-wrapper w-dyn-list"><div role="list" class="wrapper-col-wrap align-top w-dyn-items"><div role="listitem" class="col-4-wrap _1rem w-dyn-item"><a href="/blog/grounding-dino-zero-shot-detection-explained" class="card no-radius blog w-inline-block"><img loading="lazy" alt="GroundingDino object detection on the photo of a couple having lunch outside" src="https://cdn.prod.website-files.com/645cec60ffb18d5ebb37da4b/6558f0f6d628c3fb64f65fd4_grounding-dino-small.jpg" sizes="(max-width: 479px) 95vw, (max-width: 767px) 97vw, (max-width: 991px) 30vw, (max-width: 1279px) 314.65625px, (max-width: 1439px) 354.65625px, 370.65625px" srcset="https://cdn.prod.website-files.com/645cec60ffb18d5ebb37da4b/6558f0f6d628c3fb64f65fd4_grounding-dino-small-p-500.jpg 500w, https://cdn.prod.website-files.com/645cec60ffb18d5ebb37da4b/6558f0f6d628c3fb64f65fd4_grounding-dino-small.jpg 512w" class="card-image-blog"/><div class="wrap-card-parent-content no-padding-left-right no-padding-bottom"><div class="wrap-card-content"><div fs-cmsfilter-field="category" class="label margin-bottom-small">API</div><h3 fs-cmsfilter-field="title" class="dsp-md no-margin-bottom">Grounding DINO: Leading the Way in Zero-Shot Object Detection</h3><div class="wrap-button margin-top-small"><div data-w-id="a220bce4-3028-7816-00ae-e10ff04e990f" class="button-inline secondary"><div class="text-inline-cta">Read more</div><div class="icon-arrow-button"><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/645e2024c3daa18922db7350_Vector%20(1).svg" loading="lazy" alt="Arrow" class="arrow-button"/></div></div></div></div></div></a></div><div role="listitem" class="col-4-wrap _1rem w-dyn-item"><a href="/blog/train-yolov9-custom-object-detection-guide" class="card no-radius blog w-inline-block"><img loading="lazy" alt="YOLOv9 object detection basketball" src="https://cdn.prod.website-files.com/645cec60ffb18d5ebb37da4b/65dde50bc764d28abd987b34_miniature_small.jpg" class="card-image-blog"/><div class="wrap-card-parent-content no-padding-left-right no-padding-bottom"><div class="wrap-card-content"><div fs-cmsfilter-field="category" class="label margin-bottom-small">API</div><h3 fs-cmsfilter-field="title" class="dsp-md no-margin-bottom">How to Train YOLOv9 for Custom Object Detection</h3><div class="wrap-button margin-top-small"><div data-w-id="a220bce4-3028-7816-00ae-e10ff04e990f" class="button-inline secondary"><div class="text-inline-cta">Read more</div><div class="icon-arrow-button"><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/645e2024c3daa18922db7350_Vector%20(1).svg" loading="lazy" alt="Arrow" class="arrow-button"/></div></div></div></div></div></a></div><div role="listitem" class="col-4-wrap _1rem w-dyn-item"><a href="/blog/train-yolov8-custom-dataset" class="card no-radius blog w-inline-block"><img loading="lazy" alt="How to train YOLOv8 instance segmentation on a custom dataset using the Ikomia API" src="https://cdn.prod.website-files.com/645cec60ffb18d5ebb37da4b/654a7e287629552f56901295_yolov8_cover_small.svg" class="card-image-blog"/><div class="wrap-card-parent-content no-padding-left-right no-padding-bottom"><div class="wrap-card-content"><div fs-cmsfilter-field="category" class="label margin-bottom-small">API</div><h3 fs-cmsfilter-field="title" class="dsp-md no-margin-bottom">How to train YOLOv8 instance segmentation on a custom dataset </h3><div class="wrap-button margin-top-small"><div data-w-id="a220bce4-3028-7816-00ae-e10ff04e990f" class="button-inline secondary"><div class="text-inline-cta">Read more</div><div class="icon-arrow-button"><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/645e2024c3daa18922db7350_Vector%20(1).svg" loading="lazy" alt="Arrow" class="arrow-button"/></div></div></div></div></div></a></div></div></div></div></section><section class="footer"><div class="container-medium footer-padding w-container"><div class="wrapper-col footer-wrapper"><div class="col-3-5 white"><div class="wrap-link-footer"><a href="/" class="link-footer-logo w-inline-block"><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/645e37df973f95679add42b5_Group%2048096197.svg" loading="lazy" alt="Logo ikomia square
+"/></a><div class="text-sm">Build and deploy AI <br/>with your own API</div></div></div><div class="col footer-col"><div class="dsp-xs secondary">Ikomia</div><div class="wrap-link-footer"><a href="/computer-vision-algorithm-library" class="text-sm grey-footer">Ikomia HUB</a><a href="/api" class="text-sm grey-footer">Ikomia API</a><a href="/studio" class="text-sm grey-footer">Ikomia STUDIO</a><a href="/plans" class="text-sm grey-footer">Pricing</a></div></div><div class="col footer-col"><div class="dsp-xs secondary">Resources</div><div class="wrap-link-footer"><a href="https://ikomia-dev.github.io/python-api-documentation/" class="text-sm grey-footer">API Doc</a><a href="https://ikomia.ai/blog/how-to-get-started-with-ikomia-studio" class="text-sm grey-footer">STUDIO quickstart</a><a href="/blog" class="text-sm grey-footer">Blog</a><a href="https://github.com/Ikomia-dev" target="_blank" class="text-sm grey-footer">Github</a></div></div><div class="col footer-col"><div class="dsp-xs secondary">About us</div><div class="wrap-link-footer"><a href="/about-us" class="text-sm grey-footer">About us</a><a href="/about-us#open-source" class="text-sm grey-footer">Open-source</a><a href="/about-us#responsible-ai" class="text-sm grey-footer">Responsible AI</a><a href="/contact-us" class="text-sm grey-footer">Contact us</a></div></div><div class="col-2-5 footer-col-2-5 full-height"><div class="wrap-newsletter"><div class="wrap-link-footer grey"><div class="text-sm">Subscribe to our newsletter to receive the latest content and updates.</div></div><div class="form-footer w-form"><form id="wf-form-Newsletter" name="wf-form-Newsletter" data-name="Newsletter" method="get" data-wf-page-id="645cec60ffb18d55e837da33" data-wf-element-id="05ad6ada-f32b-6da5-76ae-1c9670d2e3e0" data-turnstile-sitekey="0x4AAAAAAAQTptj2So4dx43e"><div class="field-stroke"><input class="field arrow-inside w-input" maxlength="256" name="Email-2" data-name="Email 2" placeholder="Your email" type="email" id="Email-2" required=""/></div><input type="submit" data-wait="Please wait..." class="submit-button w-button" value="Submit"/></form><div class="success-message-2 w-form-done"><div class="text-sm orange">Thanks for following us !</div></div><div class="error-message-2 w-form-fail"><div class="text-sm">Something went wrong</div></div></div></div><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/6530e85a4b79e8487a6f45f5_Inception%20Program.svg" loading="lazy" alt="" class="logo-nvidia-footer"/></div></div></div><div class="footer-second"><div class="container-medium footer-padding w-container"><div class="wrap-footer-credits"><div class="wrap-footer-social"><div class="text-sm">Copyright 2026 Ikomia</div><a href="https://fr.linkedin.com/company/ikomia" target="_blank" class="link-social w-inline-block"><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/645e38acefe6b7ba697330f8_Group%20430.svg" loading="lazy" alt="Linkedin"/></a><a href="https://discord.com/invite/82Tnw9UGGc" target="_blank" class="link-social w-inline-block"><img src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/645e38ac80ba7401ddbd3e7a_Group%201.svg" loading="lazy" alt="Discord" class="discord-icon"/></a></div><div class="wrap-legal-footer"><div><a href="/legal-notice" class="text-sm grey-footer">Legal notice</a></div></div><div class="text-sm">Handcrafted by <a href="https://www.mazette.co/?utm_source=webflow&amp;utm_medium=clients&amp;utm_campaign=ikomia&amp;utm_id=web-development" rel="nofollow" target="_blank" class="text-sm grey-footer">Mazette.co</a></div></div></div></div></section></div><script src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=645cec5fffb18d770e37da2c" type="text/javascript" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/js/webflow.schunk.f2efb3c5440a81cf.js" type="text/javascript" integrity="sha384-VK02VJvMib7ytrF5M2joPWNtDQs366FZgEQ5B+Iwnjx0WBnwQXfootyziSYxdrmS" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/js/webflow.schunk.155c4407b409b853.js" type="text/javascript" integrity="sha384-XEh8xifJLz9yiypGGu2slpnndEC5zqt+S0w1/AadppJ+6J2FmLXmGl7hFDHZLUxv" crossorigin="anonymous"></script><script src="https://cdn.prod.website-files.com/645cec5fffb18d770e37da2c/js/webflow.e83c30ef.a3623f89d8205239.js" type="text/javascript" integrity="sha384-WSOKsVCiaBmy7gyTXMaVw7S4Z2x9TlCE+HDFli1WMNO3SvPPUkrGgEirMykardGe" crossorigin="anonymous"></script><!-- PIWIK -->
+<script type="text/javascript">
+(function(window, document, dataLayerName, id) {
+window[dataLayerName]=window[dataLayerName]||[],window[dataLayerName].push({start:(new Date).getTime(),event:"stg.start"});var scripts=document.getElementsByTagName('script')[0],tags=document.createElement('script');
+function stgCreateCookie(a,b,c){var d="";if(c){var e=new Date;e.setTime(e.getTime()+24*c*60*60*1e3),d="; expires="+e.toUTCString();f="; SameSite=Strict"}document.cookie=a+"="+b+d+f+"; path=/"}
+var isStgDebug=(window.location.href.match("stg_debug")||document.cookie.match("stg_debug"))&&!window.location.href.match("stg_disable_debug");stgCreateCookie("stg_debug",isStgDebug?1:"",isStgDebug?14:-1);
+var qP=[];dataLayerName!=="dataLayer"&&qP.push("data_layer_name="+dataLayerName),isStgDebug&&qP.push("stg_debug");var qPString=qP.length>0?("?"+qP.join("&")):"";
+tags.async=!0,tags.src="https://ikomia.containers.piwik.pro/"+id+".js"+qPString,scripts.parentNode.insertBefore(tags,scripts);
+!function(a,n,i){a[n]=a[n]||{};for(var c=0;c<i.length;c++)!function(i){a[n][i]=a[n][i]||{},a[n][i].api=a[n][i].api||function(){var a=[].slice.call(arguments,0);"string"==typeof a[0]&&window[dataLayerName].push({event:n+"."+i+":"+a[0],parameters:[].slice.call(arguments,1)})}}(i[c])}(window,"ppms",["tm","cm"]);
+})(window, document, 'dataLayer', '6200deb0-bd21-4d0d-a76d-a712510770e7');
+</script>
+<!-- End Piwik Code --><!--This is to style the code embed. You can find other themes to style your embed at https://highlightjs.org/-->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/styles/xcode.min.css">
+<!--This is for the code boxes-->
+<script>hljs.highlightAll();</script>
+
+<!--This is for Schema Markup (SEO)-->
+<script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@graph": [
+{
+"@type": "BreadcrumbList", 
+  "itemListElement": [{
+    "@type": "ListItem", 
+    "position": 1, 
+    "name": "Home",
+    "item": "https://www.ikomia.ai/"  
+  },{
+    "@type": "ListItem", 
+    "position": 2, 
+    "name": "Blog",
+    "item": "https://www.ikomia.ai/blog/"   
+  },{
+    "@type": "ListItem", 
+    "position": 3, 
+    "name": "YOLO-World: Revolutionizing object detection with AI",
+    "item": "https://www.ikomia.ai/blog/yolo-world-object-detection"  
+  }]
+}, {
+  "@type": "Organization",
+  "name": "Ikomia",
+  "alternateName": "Ikomia",
+  "url": "https://www.ikomia.ai/",
+  "logo": "https://assets-global.website-files.com/645cec5fffb18d770e37da2c/6464b7718d573b4402d4d45b_logo-Ikomia-signature.png"
+}, {
+  "@type": "BlogPosting",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.ikomia.ai/blog/yolo-world-object-detection"
+  },
+  "headline": "YOLO-World: Revolutionizing object detection with AI",
+  "image": "https://cdn.prod.website-files.com/645cec60ffb18d5ebb37da4b/65e87d7118d90b0f4562998e_output_1200.jpg",  
+  "author": {
+    "@type": "Person",
+    "name": "Allan Kouidri"
+  },  
+  "publisher": {
+    "@type": "Organization",
+    "name": "Ikomia",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://assets-global.website-files.com/645cec5fffb18d770e37da2c/6464b7718d573b4402d4d45b_logo-Ikomia-signature.png"
+    }
+  },
+  "datePublished": "2024-03-06T15:28:14+01:00",
+  "dateModified": "2024-09-23T09:52:37+02:00"
+}
+]
+}
+</script>
+
+<!--This is for the Table of Contents-->
+<script>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    const id = entry.target.getAttribute("id");
+    if (entry.isIntersecting) {
+      document.querySelectorAll(".active").forEach((z) => {
+        z.classList.remove("active")
+      });
+      document.querySelector(`a[href="#${id}"]`).classList.add("active");
+    }
+  });
+}, { rootMargin: '0px 0px -75% 0px' });
+</script>
+
+<script>
+( function() {
+
+	var youtube = document.querySelectorAll( ".youtube" );
+	
+	for (var i = 0; i < youtube.length; i++) {
+		
+		var source = "https://img.youtube.com/vi/"+ youtube[i].dataset.embed +"/sddefault.jpg";
+		
+		var image = new Image();
+				image.src = source;
+				image.addEventListener( "load", function() {
+					youtube[ i ].appendChild( image );
+				}( i ) );
+		
+				youtube[i].addEventListener( "click", function() {
+
+					var iframe = document.createElement( "iframe" );
+
+							iframe.setAttribute( "frameborder", "0" );
+							iframe.setAttribute( "allowfullscreen", "" );
+							iframe.setAttribute( "src", "https://www.youtube.com/embed/"+ this.dataset.embed +"?rel=0&showinfo=0&autoplay=1" );
+
+							this.innerHTML = "";
+							this.appendChild( iframe );
+				} );	
+	};
+	
+} )();</script>
+
+<!-- JQUERY -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.1/jquery.min.js" integrity="sha512-aVKKRRi/Q/YV+4mjoKBsE4x3H+BkegoM/em46NNlCqNTmUYADjBbeNefNxYV7giUp0VxICtqdrbqU7iVaeZNXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script> --></body></html>

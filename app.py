@@ -17,12 +17,12 @@ st.set_page_config(
     page_title="AI Smart Queue Detector",
     page_icon="🧠",
     layout="wide",
-    initial_sidebar_state="expanded"
+    initial_sidebar_state="collapsed"
 )
 
 
 # ==========================================
-# 2. CUSTOM CSS - DARK PROFESSIONAL THEME
+# 2. PROFESSIONAL DARK THEME
 # ==========================================
 
 st.markdown("""
@@ -30,10 +30,7 @@ st.markdown("""
 
 .stApp {
     background: linear-gradient(
-        135deg,
-        #080e1b,
-        #101d33,
-        #0b1425
+        135deg, #080e1b, #101d33, #0b1425
     );
     color: #f8fafc;
 }
@@ -42,15 +39,13 @@ st.markdown("""
     background: transparent;
 }
 
-[data-testid="stSidebar"] > div:first-child {
-    background: #101b2e;
-    border-right: 1px solid #263b59;
+[data-testid="stSidebar"] {
+    display: none;
 }
 
 .block-container {
-    max-width: 1450px;
-    padding-top: 2rem;
-    padding-bottom: 3rem;
+    max-width: 1500px;
+    padding: 2rem 3rem;
 }
 
 h1, h2, h3, p, label {
@@ -58,10 +53,9 @@ h1, h2, h3, p, label {
 }
 
 .dashboard-title {
-    font-size: 34px;
+    font-size: 36px;
     font-weight: 800;
     color: #38bdf8;
-    letter-spacing: -1px;
 }
 
 .dashboard-subtitle {
@@ -74,20 +68,26 @@ h1, h2, h3, p, label {
     font-size: 23px;
     font-weight: 750;
     color: #e2e8f0;
-    margin-top: 22px;
-    margin-bottom: 18px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.config-card {
+    background: #15243a;
+    border: 1px solid #294568;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 12px;
 }
 
 [data-testid="stMetric"] {
     background: linear-gradient(
-        145deg,
-        #172b46,
-        #122139
+        145deg, #172b46, #122139
     );
     border: 1px solid #294568;
     border-radius: 15px;
     padding: 20px;
-    min-height: 115px;
+    min-height: 120px;
 }
 
 [data-testid="stMetricLabel"] {
@@ -101,16 +101,14 @@ h1, h2, h3, p, label {
 
 div.stButton > button {
     background: linear-gradient(
-        90deg,
-        #2563eb,
-        #0ea5e9
+        90deg, #2563eb, #0ea5e9
     );
     color: white;
     border: none;
     border-radius: 12px;
-    min-height: 48px;
-    font-weight: 750;
+    min-height: 50px;
     font-size: 16px;
+    font-weight: 750;
     width: 100%;
 }
 
@@ -123,8 +121,8 @@ div.stButton > button:hover {
 [data-testid="stFileUploader"] {
     background: #152640;
     border: 1px solid #294568;
-    border-radius: 14px;
-    padding: 15px;
+    border-radius: 12px;
+    padding: 12px;
 }
 
 [data-testid="stImage"] {
@@ -137,15 +135,6 @@ div.stButton > button:hover {
     background: #14243b;
     border: 1px solid #294568;
     border-radius: 12px;
-}
-
-.status-box {
-    background: #173c36;
-    border: 1px solid #16a34a;
-    color: #bbf7d0;
-    padding: 16px;
-    border-radius: 12px;
-    font-weight: 600;
 }
 
 hr {
@@ -168,46 +157,49 @@ if "running" not in st.session_state:
 
 
 # ==========================================
-# 4. DASHBOARD HEADER
+# 4. HEADER
 # ==========================================
 
-header1, header2 = st.columns([4, 1])
+st.markdown(
+    '<div class="dashboard-title">'
+    '🧠 AI Smart Queue Detector'
+    '</div>',
+    unsafe_allow_html=True
+)
 
-with header1:
+st.markdown(
+    '<div class="dashboard-subtitle">'
+    'Intelligent Queue Monitoring | YOLOv8 People Detection '
+    '| Real-Time Analytics'
+    '</div>',
+    unsafe_allow_html=True
+)
 
-    st.markdown(
-        '<div class="dashboard-title">'
-        '🧠 AI Smart Queue Detector'
-        '</div>',
-        unsafe_allow_html=True
-    )
-
-    st.markdown(
-        '<div class="dashboard-subtitle">'
-        'Intelligent Queue Monitoring | YOLOv8 People Detection '
-        '| Real-Time Analytics'
-        '</div>',
-        unsafe_allow_html=True
-    )
-
-with header2:
-
-    st.success("● SYSTEM READY")
+st.divider()
 
 
 # ==========================================
-# 5. SIDEBAR MONITORING SETUP
+# 5. MONITORING CONFIGURATION
 # ==========================================
 
-with st.sidebar:
+st.markdown(
+    '<div class="section-title">'
+    '⚙️ Monitoring Configuration'
+    '</div>',
+    unsafe_allow_html=True
+)
 
-    st.header("⚙️ Monitoring Setup")
+# First row: Facility and Queue Zone
 
+c1, c2, c3 = st.columns(3)
+
+with c1:
     site = st.selectbox(
         "Facility Type",
         ["Hospital", "Railway Station"]
     )
 
+with c2:
     zone = st.selectbox(
         "Queue Zone",
         [
@@ -219,94 +211,78 @@ with st.sidebar:
         ]
     )
 
-    source = st.radio(
+with c3:
+    source = st.selectbox(
         "Video Source",
         ["Upload video", "Webcam"]
     )
 
-    service_rate = st.number_input(
-        "People served per minute",
-        min_value=0.2,
-        max_value=30.0,
-        value=2.0,
-        step=0.2
-    )
+# Second row: AI settings
 
-    st.divider()
+c4, c5, c6 = st.columns(3)
 
-    st.subheader("📷 Camera Settings")
-
-    with st.expander("Advanced Camera Settings"):
-
-        roi_x1 = st.slider(
-            "ROI Left",
-            0.0, 0.8, 0.05, 0.01
-        )
-
-        roi_y1 = st.slider(
-            "ROI Top",
-            0.0, 0.8, 0.15, 0.01
-        )
-
-        roi_x2 = st.slider(
-            "ROI Right",
-            0.2, 1.0, 0.95, 0.01
-        )
-
-        roi_y2 = st.slider(
-            "ROI Bottom",
-            0.2, 1.0, 0.95, 0.01
-        )
-
-    st.info(
-        "Position the camera above or diagonally facing "
-        "the queue for better detection."
-    )
-
-
-# ==========================================
-# 6. MONITORING CONFIGURATION
-# ==========================================
-
-st.markdown(
-    '<div class="section-title">'
-    '⚙️ Monitoring Configuration'
-    '</div>',
-    unsafe_allow_html=True
-)
-
-config1, config2 = st.columns(2)
-
-with config1:
-
+with c4:
     confidence = st.slider(
         "Detection Confidence",
-        min_value=0.10,
-        max_value=0.90,
-        value=0.35,
-        step=0.05
+        0.10, 0.90, 0.35, 0.05
     )
+    st.caption(f"Current confidence: {confidence:.2f}")
 
-    st.caption(
-        f"Current confidence: {confidence:.2f}"
-    )
-
-with config2:
-
+with c5:
     threshold = st.number_input(
         "Congestion Threshold (People)",
         min_value=1,
         max_value=200,
         value=15
     )
+    st.caption(f"Alert at {threshold} people")
 
-    st.caption(
-        f"Alert when queue reaches {threshold} people"
+with c6:
+    service_rate = st.number_input(
+        "People Served Per Minute",
+        min_value=0.2,
+        max_value=30.0,
+        value=2.0,
+        step=0.2
     )
+    st.caption("Used for waiting-time estimation")
 
 
 # ==========================================
-# 7. LIVE MONITORING AREA
+# 6. ADVANCED CAMERA SETTINGS
+# ==========================================
+
+with st.expander("📷 Advanced Camera Settings"):
+
+    st.write("Adjust the monitored queue region.")
+
+    r1, r2, r3, r4 = st.columns(4)
+
+    with r1:
+        roi_x1 = st.slider(
+            "ROI Left", 0.0, 0.8, 0.05, 0.01
+        )
+
+    with r2:
+        roi_y1 = st.slider(
+            "ROI Top", 0.0, 0.8, 0.15, 0.01
+        )
+
+    with r3:
+        roi_x2 = st.slider(
+            "ROI Right", 0.2, 1.0, 0.95, 0.01
+        )
+
+    with r4:
+        roi_y2 = st.slider(
+            "ROI Bottom", 0.2, 1.0, 0.95, 0.01
+        )
+
+st.divider()
+
+
+# ==========================================
+# 7. LIVE MONITORING
 # ==========================================
 
 st.markdown(
@@ -317,7 +293,7 @@ st.markdown(
 )
 
 st.caption(
-    "YOLOv8 detects people inside the selected queue region."
+    f"Monitoring: {site} | {zone}"
 )
 
 frame_box = st.empty()
@@ -327,10 +303,12 @@ frame_box.markdown("""
     background:#111c30;
     border:1px solid #294568;
     border-radius:14px;
-    padding:45px 15px;
+    padding:55px 15px;
     text-align:center;
 ">
-    <h2 style="color:#60a5fa;">📹 Video Preview</h2>
+    <h2 style="color:#60a5fa;">
+        📹 Video Preview
+    </h2>
     <p style="color:#94a3b8;">
         Upload a video or connect your webcam
         to start AI monitoring.
@@ -343,13 +321,13 @@ frame_box.markdown("""
 
 
 # ==========================================
-# 8. STATUS MESSAGE
+# 8. DETECTION STATUS
 # ==========================================
 
 status_box = st.empty()
 
 status_box.info(
-    "🔵 Frontend ready. Waiting for video input."
+    "🔵 System Ready — Waiting for video input."
 )
 
 
@@ -364,63 +342,55 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-col1, col2, col3, col4 = st.columns(4)
+m1, m2, m3, m4 = st.columns(4)
 
-m1 = col1.empty()
-m2 = col2.empty()
-m3 = col3.empty()
-m4 = col4.empty()
+metric1 = m1.empty()
+metric2 = m2.empty()
+metric3 = m3.empty()
+metric4 = m4.empty()
+
+metric1.metric("👥 People in Queue", 0)
+metric2.metric("⏱️ Estimated Wait", "0.0 min")
+metric3.metric("📈 Queue Load", "Low")
+metric4.metric("⚡ Processing Speed", "0 FPS")
 
 
-def dashboard(count, wait, density, fps, alert):
+def update_dashboard(count, wait, density, fps, alert):
 
-    m1.metric(
-        "👥 People in Queue",
-        count
+    metric1.metric(
+        "👥 People in Queue", count
     )
 
-    m2.metric(
-        "⏱️ Estimated Wait",
-        f"{wait:.1f} min"
+    metric2.metric(
+        "⏱️ Estimated Wait", f"{wait:.1f} min"
     )
 
-    m3.metric(
-        "📈 Queue Load",
-        density
+    metric3.metric(
+        "📈 Queue Load", density
     )
 
-    m4.metric(
-        "⚡ Processing Speed",
-        f"{fps:.1f} FPS"
+    metric4.metric(
+        "⚡ Processing Speed", f"{fps:.1f} FPS"
     )
 
     if alert:
-
         status_box.error(
             f"🚨 HIGH CONGESTION: {count} people detected!"
         )
-
     else:
-
         status_box.success(
             "✅ Queue level is within the configured threshold."
         )
 
 
+st.divider()
+
+
 # ==========================================
-# 10. VIDEO PROCESSING FUNCTION
+# 10. VIDEO PROCESSING
 # ==========================================
 
-def process(
-    cap,
-    analyzer,
-    confidence,
-    service_rate,
-    threshold,
-    site,
-    zone,
-    roi
-):
+def process(cap, analyzer):
 
     st.session_state.running = True
 
@@ -445,15 +415,10 @@ def process(
 
             h, w = frame.shape[:2]
 
-            # ROI coordinates
-
-            x1 = int(w * roi[0])
-            y1 = int(h * roi[1])
-
-            x2 = int(w * roi[2])
-            y2 = int(h * roi[3])
-
-            # YOLO analysis
+            x1 = int(w * roi_x1)
+            y1 = int(h * roi_y1)
+            x2 = int(w * roi_x2)
+            y2 = int(h * roi_y2)
 
             result = analyzer.analyze(
                 frame,
@@ -462,8 +427,7 @@ def process(
             )
 
             elapsed = max(
-                time.time() - start_time,
-                0.001
+                time.time() - start_time, 0.001
             )
 
             fps = 1 / elapsed
@@ -473,30 +437,17 @@ def process(
             wait = count / service_rate
 
             if count >= threshold:
-
                 density = "High"
-
             elif count >= threshold * 0.6:
-
                 density = "Moderate"
-
             else:
-
                 density = "Low"
 
             alert = count >= threshold
 
-            # Update dashboard metrics
-
-            dashboard(
-                count,
-                wait,
-                density,
-                fps,
-                alert
+            update_dashboard(
+                count, wait, density, fps, alert
             )
-
-            # Display YOLO output
 
             frame_box.image(
                 cv2.cvtColor(
@@ -507,8 +458,6 @@ def process(
                 use_container_width=True
             )
 
-            # Save event history
-
             if frame_no % 15 == 0:
 
                 st.session_state.events.append({
@@ -518,17 +467,10 @@ def process(
                     ),
 
                     "facility": site,
-
                     "zone": zone,
-
                     "people": count,
-
-                    "estimated_wait_min": round(
-                        wait, 1
-                    ),
-
+                    "estimated_wait_min": round(wait, 1),
                     "queue_load": density,
-
                     "alert": alert
 
                 })
@@ -544,8 +486,7 @@ def process(
         else:
 
             status_box.warning(
-                "⚠️ No video frames received. "
-                "Please check your video source."
+                "⚠️ No video frames received."
             )
 
     except Exception as e:
@@ -565,14 +506,14 @@ def process(
 # 11. START AI ANALYSIS
 # ==========================================
 
-st.divider()
-
 st.markdown(
     '<div class="section-title">'
-    '🎬 Start AI Analysis'
+    '🚀 Start AI Analysis'
     '</div>',
     unsafe_allow_html=True
 )
+
+uploaded = None
 
 if source == "Upload video":
 
@@ -581,29 +522,25 @@ if source == "Upload video":
         type=["mp4", "avi", "mov", "mkv"]
     )
 
-    if uploaded is not None:
-
-        st.caption(
-            f"Selected video: {uploaded.name}"
-        )
+    if uploaded:
+        st.caption(f"Selected video: {uploaded.name}")
 
     start_btn = st.button(
         "▶ Start AI Analysis",
         type="primary",
-        disabled=uploaded is None,
-        use_container_width=True
+        disabled=uploaded is None
     )
 
     if start_btn and uploaded:
 
-        suffix = (
-            os.path.splitext(uploaded.name)[1]
-            or ".mp4"
-        )
-
         path = None
 
         try:
+
+            suffix = (
+                os.path.splitext(uploaded.name)[1]
+                or ".mp4"
+            )
 
             with tempfile.NamedTemporaryFile(
                 delete=False,
@@ -611,12 +548,9 @@ if source == "Upload video":
             ) as f:
 
                 f.write(uploaded.getvalue())
-
                 path = f.name
 
-            with st.spinner(
-                "Loading YOLOv8 detection model..."
-            ):
+            with st.spinner("Loading YOLOv8 model..."):
 
                 analyzer = QueueAnalyzer(load_model())
 
@@ -624,53 +558,31 @@ if source == "Upload video":
 
             if not cap.isOpened():
 
-                st.error(
-                    "Unable to open uploaded video."
-                )
-
+                st.error("Unable to open uploaded video.")
                 cap.release()
 
             else:
 
-                process(
-                    cap,
-                    analyzer,
-                    confidence,
-                    service_rate,
-                    threshold,
-                    site,
-                    zone,
-                    (roi_x1, roi_y1, roi_x2, roi_y2)
-                )
+                process(cap, analyzer)
 
         except Exception as e:
 
-            st.error(
-                f"Processing error: {e}"
-            )
+            st.error(f"Processing error: {e}")
 
         finally:
 
             if path and os.path.exists(path):
-
                 os.remove(path)
-
-
-# ==========================================
-# 12. WEBCAM MODE
-# ==========================================
 
 else:
 
     st.warning(
-        "Allow camera permission on your laptop "
-        "before starting webcam monitoring."
+        "Allow camera access on your laptop before starting."
     )
 
     start_btn = st.button(
         "▶ Start Webcam Analysis",
-        type="primary",
-        use_container_width=True
+        type="primary"
     )
 
     if start_btn:
@@ -679,9 +591,7 @@ else:
 
         try:
 
-            with st.spinner(
-                "Loading YOLOv8 detection model..."
-            ):
+            with st.spinner("Loading YOLOv8 model..."):
 
                 analyzer = QueueAnalyzer(load_model())
 
@@ -689,38 +599,23 @@ else:
 
             if not cap.isOpened():
 
-                st.error(
-                    "Unable to access webcam. "
-                    "Check camera permissions."
-                )
-
+                st.error("Unable to access webcam.")
                 cap.release()
 
             else:
 
-                process(
-                    cap,
-                    analyzer,
-                    confidence,
-                    service_rate,
-                    threshold,
-                    site,
-                    zone,
-                    (roi_x1, roi_y1, roi_x2, roi_y2)
-                )
+                process(cap, analyzer)
 
         except Exception as e:
 
             if cap is not None:
                 cap.release()
 
-            st.error(
-                f"Webcam error: {e}"
-            )
+            st.error(f"Webcam error: {e}")
 
 
 # ==========================================
-# 13. QUEUE EVENT HISTORY
+# 12. QUEUE EVENT HISTORY
 # ==========================================
 
 st.divider()
@@ -748,30 +643,25 @@ if st.session_state.events:
         "⬇ Download Event Log (CSV)",
         df.to_csv(index=False).encode("utf-8"),
         file_name="queue_events.csv",
-        mime="text/csv",
-        use_container_width=True
+        mime="text/csv"
     )
 
 else:
 
     st.info(
-        "Queue events will appear here "
-        "during video analysis."
+        "Queue events will appear here during video analysis."
     )
 
 
 # ==========================================
-# 14. WAITING TIME INFORMATION
+# 13. INFORMATION
 # ==========================================
 
-with st.expander(
-    "ℹ️ How Waiting Time Is Calculated"
-):
+with st.expander("ℹ️ Waiting Time Calculation"):
 
     st.write(
-        "Estimated Waiting Time = "
-        "People detected in queue / "
-        "People served per minute."
+        "Estimated Waiting Time = People detected "
+        "inside the queue / People served per minute."
     )
 
     st.write(
@@ -780,46 +670,32 @@ with st.expander(
     )
 
 
-# ==========================================
-# 15. PRIVACY AND RESPONSIBLE AI
-# ==========================================
-
-with st.expander(
-    "🔐 Privacy and Responsible AI"
-):
+with st.expander("🔐 Privacy and Responsible AI"):
 
     st.write(
         "This prototype detects and counts people. "
-        "It does not identify individuals "
-        "or perform face recognition."
-    )
-
-    st.write(
-        "Process camera feeds only with appropriate "
-        "authorization, signage, retention controls "
-        "and institutional approval."
+        "It does not identify individuals or perform face recognition. "
+        "Use camera feeds only with appropriate authorization."
     )
 
 
 # ==========================================
-# 16. FOOTER
+# 14. FOOTER
 # ==========================================
 
 st.divider()
 
-st.markdown(
-    """
-    <div style="
-        text-align:center;
-        color:#94a3b8;
-        padding:15px;
-        font-size:13px;
-    ">
-        🧠 AI Smart Queue Detector |
-        Powered by YOLOv8 and Streamlit
-        <br>
-        Intelligent Queue Monitoring System
-    </div>
-    """,
-    unsafe_allow_html=True
-)
+st.markdown("""
+<div style="
+    text-align:center;
+    color:#94a3b8;
+    padding:15px;
+    font-size:13px;
+">
+    🧠 AI Smart Queue Detector
+    <br>
+    Powered by YOLOv8 and Streamlit
+    <br>
+    Intelligent Queue Monitoring System
+</div>
+""", unsafe_allow_html=True)
